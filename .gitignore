@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+Formal_Public_Deposit_v3/
+*.zip

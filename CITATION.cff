@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it and the data record."
+type: software
+title: "harmonized-omics-evaluation-records"
+version: "1.0.4"
+license: BSD-3-Clause
+repository-code: "https://github.com/23008613g/harmonized-omics-evaluation-records"
+authors:
+  - family-names: Zhang
+    given-names: Cheng
+    affiliation: "School of Chinese Medicine, The University of Hong Kong, Hong Kong SAR, China"
+references:
+  - type: dataset
+    title: "Harmonized evaluation records for supervised feature construction across 1,102 public omics datasets"
+    authors:
+      - family-names: Zhang
+        given-names: Cheng
+    doi: "10.5281/zenodo.24071269"
