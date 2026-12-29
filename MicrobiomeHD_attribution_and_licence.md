@@ -1,0 +1,48 @@
+# MicrobiomeHD source data and original studies
+
+## Source licence
+
+The MicrobiomeHD source data used for 28 tasks are distributed under the [Creative Commons Attribution–NonCommercial 4.0 International licence (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en). The CC BY 4.0 licence in `DATA_LICENSE` covers the author’s contributions to the derived records. It does not relicense MicrobiomeHD source material or other third-party content.
+
+**Data source.** Duvallet, C., Gibbons, S., Gurry, T., Irizarry, R. & Alm, E. *MicrobiomeHD: the human gut microbiome in health and disease*. Zenodo, version 1 (2017). [10.5281/zenodo.569601](https://doi.org/10.5281/zenodo.569601).
+
+**Database publication.** Duvallet, C., Gibbons, S. M., Gurry, T., Irizarry, R. A. & Alm, E. J. Meta-analysis of gut microbiome studies identifies disease-specific and shared responses. *Nature Communications* **8**, 1784 (2017). [10.1038/s41467-017-01973-8](https://doi.org/10.1038/s41467-017-01973-8).
+
+## How the data were used
+
+The evaluation used the count tables and sample metadata processed by the MicrobiomeHD team. The analysis selected a binary contrast for each task, matched sample identifiers, encoded the two groups as binary labels and log-transformed relative abundances. The evaluation records include the selected group labels, feature identifiers, test predictions and performance estimates. The package does not redistribute the source count matrices or raw sequencing reads.
+
+## Original studies
+
+The [MicrobiomeHD source record](https://zenodo.org/records/569601) asks users to cite the database and the original publication for each dataset used. To locate a study, select `mbhd` in the source or repository field and match the dataset ID below. Each ID is the source archive filename without the suffix `_results.tar.gz`. The title links to PubMed and the DOI links to the publication.
+
+| Dataset ID | Original publication | DOI |
+|---|---|---|
+| `asd_son` | Son, J. S. et al. [Comparison of fecal microbiota in children with autism spectrum disorders and neurotypical siblings in the Simons Simplex Collection](https://pubmed.ncbi.nlm.nih.gov/26427004/). *PLOS ONE* (2015). | [10.1371/journal.pone.0137725](https://doi.org/10.1371/journal.pone.0137725) |
+| `autism_kb` | Kang, D.-W. et al. [Reduced incidence of Prevotella and other fermenters in intestinal microflora of autistic children](https://pubmed.ncbi.nlm.nih.gov/23844187/). *PLOS ONE* (2013). | [10.1371/journal.pone.0068322](https://doi.org/10.1371/journal.pone.0068322) |
+| `cdi_schubert` | Schubert, A. M. et al. [Microbiome data distinguish patients with Clostridium difficile infection and non-C. difficile-associated diarrhea from healthy controls](https://pubmed.ncbi.nlm.nih.gov/24803517/). *mBio* (2014). | [10.1128/mBio.01021-14](https://doi.org/10.1128/mBio.01021-14) |
+| `cdi_vincent_v3v5` | Vincent, C. et al. [Reductions in intestinal Clostridiales precede the development of nosocomial Clostridium difficile infection](https://pubmed.ncbi.nlm.nih.gov/24450844/). *Microbiome* (2013). | [10.1186/2049-2618-1-18](https://doi.org/10.1186/2049-2618-1-18) |
+| `cdi_youngster` | Youngster, I. et al. [Fecal microbiota transplant for relapsing Clostridium difficile infection using a frozen inoculum from unrelated donors: a randomized, open-label, controlled pilot study](https://pubmed.ncbi.nlm.nih.gov/24762631/). *Clinical Infectious Diseases* (2014). | [10.1093/cid/ciu135](https://doi.org/10.1093/cid/ciu135) |
+| `crc_baxter` | Baxter, N. T. et al. [Microbiota-based model improves the sensitivity of fecal immunochemical test for detecting colonic lesions](https://pubmed.ncbi.nlm.nih.gov/27056827/). *Genome Medicine* (2016). | [10.1186/s13073-016-0290-3](https://doi.org/10.1186/s13073-016-0290-3) |
+| `crc_xiang` | Chen, W. et al. [Human intestinal lumen and mucosa-associated microbiota in patients with colorectal cancer](https://pubmed.ncbi.nlm.nih.gov/22761885/). *PLOS ONE* (2012). | [10.1371/journal.pone.0039743](https://doi.org/10.1371/journal.pone.0039743) |
+| `crc_zackular` | Zackular, J. P. et al. [The human gut microbiome as a screening tool for colorectal cancer](https://pubmed.ncbi.nlm.nih.gov/25104642/). *Cancer Prevention Research* (2014). | [10.1158/1940-6207.CAPR-14-0129](https://doi.org/10.1158/1940-6207.CAPR-14-0129) |
+| `crc_zeller` | Zeller, G. et al. [Potential of fecal microbiota for early-stage detection of colorectal cancer](https://pubmed.ncbi.nlm.nih.gov/25432777/). *Molecular Systems Biology* (2014). | [10.15252/msb.20145645](https://doi.org/10.15252/msb.20145645) |
+| `crc_zhao` | Wang, T. et al. [Structural segregation of gut microbiota between colorectal cancer patients and healthy volunteers](https://pubmed.ncbi.nlm.nih.gov/21850056/). *The ISME Journal* (2012). | [10.1038/ismej.2011.109](https://doi.org/10.1038/ismej.2011.109) |
+| `edd_singh` | Singh, P. et al. [Intestinal microbial communities associated with acute enteric infections and disease recovery](https://pubmed.ncbi.nlm.nih.gov/26395244/). *Microbiome* (2015). | [10.1186/s40168-015-0109-2](https://doi.org/10.1186/s40168-015-0109-2) |
+| `hiv_dinh` | Dinh, D. M. et al. [Intestinal microbiota, microbial translocation, and systemic inflammation in chronic HIV infection](https://pubmed.ncbi.nlm.nih.gov/25057045/). *The Journal of Infectious Diseases* (2015). | [10.1093/infdis/jiu409](https://doi.org/10.1093/infdis/jiu409) |
+| `hiv_lozupone` | Lozupone, C. A. et al. [Alterations in the gut microbiota associated with HIV-1 infection](https://pubmed.ncbi.nlm.nih.gov/24034618/). *Cell Host & Microbe* (2013). | [10.1016/j.chom.2013.08.006](https://doi.org/10.1016/j.chom.2013.08.006) |
+| `hiv_noguerajulian` | Noguera-Julian, M. et al. [Gut microbiota linked to sexual preference and HIV infection](https://pubmed.ncbi.nlm.nih.gov/27077120/). *EBioMedicine* (2016). | [10.1016/j.ebiom.2016.01.032](https://doi.org/10.1016/j.ebiom.2016.01.032) |
+| `ibd_alm` | Papa, E. et al. [Non-invasive mapping of the gastrointestinal microbiota identifies children with inflammatory bowel disease](https://pubmed.ncbi.nlm.nih.gov/22768065/). *PLOS ONE* (2012). | [10.1371/journal.pone.0039242](https://doi.org/10.1371/journal.pone.0039242) |
+| `ibd_engstrand_maxee` | Willing, B. P. et al. [A pyrosequencing study in twins shows that gastrointestinal microbial profiles vary with inflammatory bowel disease phenotypes](https://pubmed.ncbi.nlm.nih.gov/20816835/). *Gastroenterology* (2010). | [10.1053/j.gastro.2010.08.049](https://doi.org/10.1053/j.gastro.2010.08.049) |
+| `ibd_gevers_2014` | Gevers, D. et al. [The treatment-naive microbiome in new-onset Crohn’s disease](https://pubmed.ncbi.nlm.nih.gov/24629344/). *Cell Host & Microbe* (2014). | [10.1016/j.chom.2014.02.005](https://doi.org/10.1016/j.chom.2014.02.005) |
+| `ibd_huttenhower` | Morgan, X. C. et al. [Dysfunction of the intestinal microbiome in inflammatory bowel disease and treatment](https://pubmed.ncbi.nlm.nih.gov/23013615/). *Genome Biology* (2012). | [10.1186/gb-2012-13-9-r79](https://doi.org/10.1186/gb-2012-13-9-r79) |
+| `mhe_zhang` | Zhang, Z. et al. [Large-scale survey of gut microbiota associated with MHE via 16S rRNA-based pyrosequencing](https://pubmed.ncbi.nlm.nih.gov/23877352/). *The American Journal of Gastroenterology* (2013). | [10.1038/ajg.2013.221](https://doi.org/10.1038/ajg.2013.221) |
+| `nash_chan` | Wong, V. W. et al. [Molecular characterization of the fecal microbiota in patients with nonalcoholic steatohepatitis—a longitudinal study](https://pubmed.ncbi.nlm.nih.gov/23638162/). *PLOS ONE* (2013). | [10.1371/journal.pone.0062885](https://doi.org/10.1371/journal.pone.0062885) |
+| `nash_ob_baker` | Zhu, L. et al. [Characterization of gut microbiomes in nonalcoholic steatohepatitis (NASH) patients: a connection between endogenous alcohol and NASH](https://pubmed.ncbi.nlm.nih.gov/23055155/). *Hepatology* (2013). | [10.1002/hep.26093](https://doi.org/10.1002/hep.26093) |
+| `ob_goodrich` | Goodrich, J. K. et al. [Human genetics shape the gut microbiome](https://pubmed.ncbi.nlm.nih.gov/25417156/). *Cell* (2014). | [10.1016/j.cell.2014.09.053](https://doi.org/10.1016/j.cell.2014.09.053) |
+| `ob_gordon_2008_v2` | Turnbaugh, P. J. et al. [A core gut microbiome in obese and lean twins](https://pubmed.ncbi.nlm.nih.gov/19043404/). *Nature* (2009). | [10.1038/nature07540](https://doi.org/10.1038/nature07540) |
+| `ob_ross` | Ross, M. C. et al. [16S gut community of the Cameron County Hispanic Cohort](https://pubmed.ncbi.nlm.nih.gov/25763184/). *Microbiome* (2015). | [10.1186/s40168-015-0072-y](https://doi.org/10.1186/s40168-015-0072-y) |
+| `ob_zupancic` | Zupancic, M. L. et al. [Analysis of the gut microbiota in the Old Order Amish and its relation to the metabolic syndrome](https://pubmed.ncbi.nlm.nih.gov/22905200/). *PLOS ONE* (2012). | [10.1371/journal.pone.0043052](https://doi.org/10.1371/journal.pone.0043052) |
+| `par_scheperjans` | Scheperjans, F. et al. [Gut microbiota are related to Parkinson’s disease and clinical phenotype](https://pubmed.ncbi.nlm.nih.gov/25476529/). *Movement Disorders* (2015). | [10.1002/mds.26069](https://doi.org/10.1002/mds.26069) |
+| `ra_littman` | Scher, J. U. et al. [Expansion of intestinal Prevotella copri correlates with enhanced susceptibility to arthritis](https://pubmed.ncbi.nlm.nih.gov/24192039/). *eLife* (2013). | [10.7554/eLife.01202](https://doi.org/10.7554/eLife.01202) |
+| `t1d_alkanani` | Alkanani, A. K. et al. [Alterations in intestinal microbiota correlate with susceptibility to type 1 diabetes](https://pubmed.ncbi.nlm.nih.gov/26068542/). *Diabetes* (2015). | [10.2337/db14-1847](https://doi.org/10.2337/db14-1847) |
