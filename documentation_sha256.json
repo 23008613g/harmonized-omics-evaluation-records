@@ -1,0 +1,16 @@
+{
+  "base_release": "v1.0.6",
+  "base_manifest_sha256": "47f631501bd41092d6c3d48c0fffebec0d7451f2007eda0028689eb11715a6fa",
+  "core": {
+    "evaluator/protocol.py": "2109c0b4f2c642d487765e648a716397d7ff708e45aab6883b27ba32befa7874",
+    "fetch.py": "41540300953613f816bb3ede875b850217f2f117c95091b6910d52801f02395d",
+    "gxa.py": "d5917ae0245bd51b712150abd7f392e3f588b006054e56c86863f91e2bed2572"
+  },
+  "support": {
+    "CITATION.cff": "770323f3761f4dfc0b57b792bca81b4976a4c905a2363410e4e091e2aae6e475",
+    "README.md": "0a231e38e6ef64c0756301fd71f64762635ac159cb232ff42a4b28dc03bc4f31",
+    "scripts/check_formal_code.py": "0f2e27d54fce9c9111df0120e11da1371d3fc9974ff9c0827be6fdb0e572d508",
+    "scripts/curation/build_rereview_packets.py": "6665e7f70171c920bcad353d3efa73766b73951a61b1e04e3d2fa7560bd3b003",
+    "scripts/restore_omicscv.py": "6bcfc83f2ec69564440f29abfd07cdaf235b46b60f5cfa07ace425ab93e8b2d3"
+  }
+}

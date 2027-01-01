@@ -1,4 +1,4 @@
-"""Leakage-safe, method-matched supervised benchmarking protocol."""
+"""Paired evaluation of pre-split and fold-contained feature construction."""
 from __future__ import annotations
 
 from hashlib import sha256

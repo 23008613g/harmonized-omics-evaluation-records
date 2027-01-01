@@ -8,10 +8,10 @@ repository-code: "https://github.com/23008613g/harmonized-omics-evaluation-recor
 authors:
   - family-names: Zhang
     given-names: Cheng
-    affiliation: "School of Chinese Medicine, The University of Hong Kong, Hong Kong SAR, China"
+    affiliation: "School of Chinese Medicine, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong SAR, China; Department of Data Science and Artificial Intelligence, Faculty of Computer and Mathematical Sciences, The Hong Kong Polytechnic University, Hong Kong SAR, China"
 references:
   - type: dataset
-    title: "Harmonized evaluation records for supervised feature construction across 1,102 public omics datasets"
+    title: "An omics benchmark with 1.5 million pairs in metabolomics, transcriptomics, proteomics and microbiome datasets"
     authors:
       - family-names: Zhang
         given-names: Cheng

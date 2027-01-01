@@ -29,7 +29,7 @@ SKIP_COLS = re.compile(r"(?i)(file|uri|accession|scan|date|ref|protocol ref|term
 
 
 def _get(url: str, name: str) -> str:
-    """Fetch with curl (this Python build has no CA bundle configured) and cache the response."""
+    """Fetch with curl and cache the response."""
     FETCH.mkdir(exist_ok=True)
     path = FETCH / name
     if not path.exists():

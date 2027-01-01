@@ -40,8 +40,8 @@ def _cache_path(key: str) -> Path:
 def get(url: str, *, key: str, head_bytes: int | None = None) -> str | None:
     """Fetch a URL, caching the body. Returns None on permanent failure.
 
-    head_bytes issues a Range request; servers that ignore Range simply
-    return more data, which is harmless because we only parse the front.
+    Setting head_bytes requests a byte range. Servers that ignore the
+    Range header may return the full response.
     """
     p = _cache_path(key)
     if p.exists():

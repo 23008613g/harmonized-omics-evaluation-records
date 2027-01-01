@@ -29,15 +29,10 @@ GXA_FTP = ("https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/"
 MIN_SAMPLES = 30
 MIN_PER_CLASS = 10
 MIN_FEATURES = 20
-# Transcriptomes carry tens of thousands of genes. Keeping the most
-# variable subset is unsupervised, so it cannot leak the labels; the
-# PCA arm of this study measures that class of optimism directly and
-# finds it negligible. The cap exists purely to bound compute.
+# The feature cap limits computation.
 MAX_FEATURES = 5000
 
-# Factor names that describe a biological grouping rather than a time,
-# a site or a technical property. Mirrors the metabolomics rule so the
-# platforms are treated identically.
+# Expression Atlas uses the factor-name patterns below.
 FACTOR_ELIGIBLE = re.compile(
     r"disease|diagnos|patholog|tumou?r|cancer|carcinom|"
     r"compound|treatment|dose|drug|irradiat|stimul|"
