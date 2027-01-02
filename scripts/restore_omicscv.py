@@ -14,7 +14,7 @@ import stat
 from zipfile import BadZipFile, ZipFile
 import zlib
 
-ARCHIVE_SHA = "65cdef840d80a6db59ea25fa00af8cb13c570d23a0bec599215af2bfa7f30be5"
+ARCHIVE_SHA = "729b21cc77bcf63cdc54629f2c748e68cf6e274e66db0cb0873d0c3c37e79388"
 PRIOR_DOI = "10.5281/zenodo.24546019"
 PRIOR_SHA = "81e59d0c90f2c4849c82410ea558278bc15c6146c6abddd7f9edf5a37bf56d3f"
 REVIEW_SHA = "e5b5ebcbd3a411ab0e9d220e39b368378d6aa31148f96d287cf0380c37c2e1ee"

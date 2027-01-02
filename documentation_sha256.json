@@ -7,10 +7,10 @@
     "gxa.py": "d5917ae0245bd51b712150abd7f392e3f588b006054e56c86863f91e2bed2572"
   },
   "support": {
-    "CITATION.cff": "770323f3761f4dfc0b57b792bca81b4976a4c905a2363410e4e091e2aae6e475",
+    "CITATION.cff": "9be5c99c390f783d3b7fd4141456397241165db0bbc71b7cad1d64427bd948ac",
     "README.md": "0a231e38e6ef64c0756301fd71f64762635ac159cb232ff42a4b28dc03bc4f31",
     "scripts/check_formal_code.py": "0f2e27d54fce9c9111df0120e11da1371d3fc9974ff9c0827be6fdb0e572d508",
     "scripts/curation/build_rereview_packets.py": "6665e7f70171c920bcad353d3efa73766b73951a61b1e04e3d2fa7560bd3b003",
-    "scripts/restore_omicscv.py": "6bcfc83f2ec69564440f29abfd07cdaf235b46b60f5cfa07ace425ab93e8b2d3"
+    "scripts/restore_omicscv.py": "4341ff27d013dd6a46fc5a77122ba466f2c6ff2fa47178a2acb898fd6c8689e2"
   }
 }

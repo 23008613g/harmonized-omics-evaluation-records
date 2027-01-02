@@ -11,7 +11,7 @@ authors:
     affiliation: "School of Chinese Medicine, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong SAR, China; Department of Data Science and Artificial Intelligence, Faculty of Computer and Mathematical Sciences, The Hong Kong Polytechnic University, Hong Kong SAR, China"
 references:
   - type: dataset
-    title: "An omics benchmark with 1.5 million pairs in metabolomics, transcriptomics, proteomics and microbiome datasets"
+    title: "A data leakage benchmark built from over 1,000 metabolomic, transcriptomic, proteomic and microbiome datasets"
     authors:
       - family-names: Zhang
         given-names: Cheng
