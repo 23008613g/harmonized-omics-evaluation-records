@@ -4,11 +4,9 @@
 
 **OmicsCV Pairs** covers 1,102 public omics tasks. The 1,087 tasks that completed evaluation with the original labels yielded 1,512,300 pairs of test predictions. Each pair links the pre-split and fold-contained predictions for the same test observation, method, repeat and outer fold.
 
-This repository contains the evaluation and validation code for the five supervised feature construction methods.
+The OmicsCV Pairs Zenodo record provides the data in `OmicsCV_Pairs.zip` and the evaluation and validation code in `evaluation_code.zip`. The code snapshot retains the v1.0.6 evaluation logic for the five supervised feature construction methods and includes a [script to verify and extract the data archive](scripts/restore_omicscv.py).
 
-The [v1.0.6 evaluation code](https://github.com/23008613g/harmonized-omics-evaluation-records/tree/v1.0.6) and the current branch use the same evaluation logic. This branch also provides a [data assembly script](scripts/restore_omicscv.py) for combining the two data records locally.
-
-- Data record (reserved DOI) https://doi.org/10.5281/zenodo.24071269
+- Data and code (reserved DOI) https://doi.org/10.5281/zenodo.24071269
 - The author's contributions to the derived records are licensed under CC BY 4.0. Third-party material retains its original terms. The [MicrobiomeHD source data](https://doi.org/10.5281/zenodo.569601) are distributed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en).
 - For a MicrobiomeHD task, cite Duvallet et al. and the original study. The [source and citation table](MicrobiomeHD_attribution_and_licence.md) links each of the 28 dataset IDs to its original publication.
 - Code licence: BSD 3-Clause (`LICENSE`)
@@ -27,7 +25,7 @@ The Metabolomics Workbench snapshot of 5 August 2026 (`mw_catalog.json` in `prov
 | `documentation_sha256.json` | Hashes of the original manifest, three annotated core files and five supporting files. |
 | `scripts/assemble_release.py` | Definitions of the 12 archive tables used by the deposit validator. |
 | `scripts/validate_formal_deposit.py`, `scripts/formal_deposit_contract.py` | Validator for the complete 12-table directory. |
-| `scripts/restore_omicscv.py` | Verifies both input archives and assembles the complete directory and blinded decisions offline. |
+| `scripts/restore_omicscv.py` | Verifies and extracts `OmicsCV_Pairs.zip` offline into a new directory. |
 | `scripts/check_formal_code.py` | Checks all 18 core files and the five supporting files against the two manifests. |
 | `scripts/rereview_agreement.py` | Compares the archived model decisions with the later model re-review of 258 tasks. |
 | `scripts/build_task_flags.py` | Builds `task_flags.csv`, which contains the five rule-based flags included in the data package. |
@@ -48,7 +46,7 @@ The Metabolomics Workbench snapshot of 5 August 2026 (`mw_catalog.json` in `prov
 
 In v1.0.6, eleven of the 18 core files match the original run manifest byte for byte. Renaming the evaluation package to `evaluator` affected imports, paths and identifiers in `evaluator/checkpoints.py`, `evaluator/runner_support.py` and `evaluator/run_benchmark.py`. The default inclusion-list path also changed. The HTTP client identifiers in `fetch.py` and `mbhd.py` identify this repository. Other differences in the loaders are confined to comments and documentation.
 
-Relative to v1.0.6, only comments or docstrings changed in three core files (`gxa.py`, `fetch.py` and `evaluator/protocol.py`) and the packet builder. The checker uses the documentation manifest for these three core files, v1.0.6 release hashes for six and formal-run hashes for nine. It also verifies this README, the citation file, the packet builder, the assembly script and the checker itself.
+Relative to v1.0.6, only comments or docstrings changed in three core files (`gxa.py`, `fetch.py` and `evaluator/protocol.py`) and the packet builder. The checker uses the documentation manifest for these three core files, v1.0.6 release hashes for six and formal-run hashes for nine. It also verifies this README, the citation file, the packet builder, the extraction script and the checker itself.
 
 The archived `code_sha256` covers the file paths and contents used in the formal run. The permutation plan hash (`permutation_plan_sha256`) includes the package name in the algorithm identifier. Both hashes differ between the formal run and v1.0.6. The code hash also depends on comments and docstrings. The rules for deriving permutation and model seeds are unchanged.
 
@@ -94,29 +92,31 @@ After filtering, preprocessing retained at most 5,000 features. The five supervi
 
 ## Usage
 
-The OmicsCV Pairs archive (reserved DOI `10.5281/zenodo.24071269`) contains five new tables, 1,102 checkpoints, a catalogue and a data dictionary in `OmicsCV_Pairs.zip`. The prediction and diagnostic tables can be used directly. The dictionary describes all 12 tables across both records.
+The OmicsCV Pairs record contains all 12 tables, 1,102 checkpoints, the source catalogue and the data dictionary in `OmicsCV_Pairs.zip`. The same record provides `blinded_rereview_decisions.csv`, `task_flags.csv`, `provenance_inputs.zip`, `evaluation_code.zip`, `MicrobiomeHD_attribution_and_licence.md`, a README and `SHA256SUMS.txt`.
 
-For the full validation workflow, obtain `omics-cv-selection-bias-1.1.0.zip` from the [earlier versioned record](https://doi.org/10.5281/zenodo.24546019). Seven shared tables and the blinded re-review decisions are stored there only. The script checks the SHA-256 of both ZIP files, extracts only the eight required files from the earlier archive and verifies them against their expected hashes. It writes the combined tables and checkpoints to `restored/Formal_Public_Deposit_v3/` and the decisions to `restored/blinded_rereview_decisions.csv`.
+Check the downloaded files against `SHA256SUMS.txt`. Run the commands below from the root of this repository or the extracted code snapshot, where `scripts/` and `mtbls_screen/` are located. The examples assume that `OmicsCV_Pairs.zip` and `blinded_rereview_decisions.csv` are in the working directory. Adjust the input paths as needed.
 
-Place both ZIP files in the working directory or supply their paths. Run these commands from the repository root with a new output directory.
+The extraction script uses only the Python standard library. It verifies the ZIP's SHA-256 digest, checks the manifest and file checksums and extracts the archive to `restored/OmicsCV_Pairs/`. The directory specified by `--out` must not already exist. The agreement analysis reads the separate CSV directly.
 
 ```bash
-python scripts/restore_omicscv.py --archive OmicsCV_Pairs.zip --prior omics-cv-selection-bias-1.1.0.zip --out restored
 python scripts/check_formal_code.py
-python scripts/validate_formal_deposit.py --root restored/Formal_Public_Deposit_v3
-python scripts/rereview_agreement.py --decisions restored/blinded_rereview_decisions.csv --deposit restored/Formal_Public_Deposit_v3
+python scripts/restore_omicscv.py --archive OmicsCV_Pairs.zip --out restored
+python scripts/validate_formal_deposit.py --root restored/OmicsCV_Pairs
+python scripts/rereview_agreement.py --decisions blinded_rereview_decisions.csv --deposit restored/OmicsCV_Pairs
 ```
+
+Use the extracted `OmicsCV_Pairs/` directory for all `--deposit` arguments below.
 
 The following command recomputes the stored AUCs independently of scikit-learn.
 
 ```
-python scripts/recompute_fold_auc.py --deposit restored/Formal_Public_Deposit_v3
+python scripts/recompute_fold_auc.py --deposit restored/OmicsCV_Pairs
 ```
 
 Use a new output filename to rebuild the task flags. The constant-score check reads `outer_fold_predictions.csv` in chunks.
 
 ```
-python scripts/build_task_flags.py --deposit restored/Formal_Public_Deposit_v3 --out task_flags_rebuilt.csv
+python scripts/build_task_flags.py --deposit restored/OmicsCV_Pairs --out task_flags_rebuilt.csv
 ```
 
 ## Evaluating a new method on the same folds
@@ -126,7 +126,7 @@ The records keep the outer splits of every task with an observed evaluation (1,0
 1. Export the splits of a task:
 
    ```
-   python scripts/export_outer_folds.py --deposit restored/Formal_Public_Deposit_v3 --dataset <dataset_id> --out <dataset_id>_outer_folds.csv
+   python scripts/export_outer_folds.py --deposit restored/OmicsCV_Pairs --dataset <dataset_id> --out <dataset_id>_outer_folds.csv
    ```
 
    Each row describes one observation in one outer split. The export script reads the stored test indices and derives the training indices as their complement. It checks split sizes and labels against the checkpoint and prints the input fingerprint. The field `role` is `train` or `test`. The zero-based `sample_index` identifies the loaded matrix row and matches `test_index` for test observations in `outer_fold_predictions.csv`. The `observed_split_plan_sha256` hash covers both outer and inner splits. The archive omits the individual inner fold assignments.
